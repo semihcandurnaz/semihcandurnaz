@@ -23,7 +23,7 @@ Müşterilerin online randevu aldığı, salonun randevularını tek panelden y�
 Android sürümü hazır, Google Play yayınına hazırlanıyor.<br>
 `Unity 6` `C#`
 
-**📈 [Ethereum Etkisiyle RAM Fiyat Analizi](https://github.com/semihcandurnaz/ram-fiyat-analizi)** · *Makine Öğrenmesi dersi projesi*<br>
+**📈 [Ethereum Etkisiyle RAM Fiyat Analizi](https://github.com/semihcandurnaz/ram-fiyat-analizi)** · *Makine Öğrenmesi dersi ekip projesi*<br>
 CRISP-DM ile Ethereum fiyatlarının RAM fiyatlarına etkisinin analizi; 12 regresyon algoritmasının karşılaştırılması, en iyi model R² = 0,88. Streamlit arayüzü ve sunum videosu dahil.<br>
 `Python` `scikit-learn` `XGBoost` `Streamlit`
 
